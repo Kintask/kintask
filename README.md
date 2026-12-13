@@ -2,9 +2,9 @@
 
 KinTask connects a question, the documents used to answer it and a separate evaluation of the result. The workflow records which steps completed and how the answer was assessed.
 
-[View the hosted walkthrough](https://kintask.vercel.app/#learn-more) · [Compare sample answers](https://ricardo-lopez-engineering.vercel.app/#kintask)
+[View the hosted walkthrough](https://kintask.vercel.app/#learn-more)
 
-Open **Learn More** to follow the workflow, or compare three possible answers against a short reference in the standalone example. Neither walkthrough requires a model key or a live transaction.
+Open **Learn More** to follow the workflow without a model key or a live transaction.
 
 ## How it works
 
